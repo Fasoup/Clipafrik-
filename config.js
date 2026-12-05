@@ -1,0 +1,2 @@
+// Configuration Supabase (la clé anon est publique par conception ; la sécurité vient des règles SQL).
+window.CLIPAFRIK_CONFIG={SUPABASE_URL:'https://ubjbpmmevdysqqlksvqn.supabase.co',SUPABASE_ANON_KEY:'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InViamJwbW1ldmR5c3FxbGtzdnFuIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY0NzA4MjYsImV4cCI6MjExMjA0NjgyNn0.jrdqr8vQDRdnkCpvVu4kmmHgl7GW1y-6fSR61WP-xGE'};
