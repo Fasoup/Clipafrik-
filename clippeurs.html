@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Clipafrik · Espace clippeurs</title>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#050505;--pn:#0e0e0e;--pn2:#161616;--fg:#f4f4f0;--mut:#9a9a94;--acc:#D7FF3A;--line:rgba(255,255,255,.1);--bad:#ff5b5b;--ok:#4be38a;--disp:'Anton','Impact','Arial Narrow',sans-serif;--body:'Space Grotesk','Helvetica Neue',Arial,sans-serif;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 *,*::before,*::after{box-sizing:inherit}
@@ -67,6 +67,23 @@ h1 span{color:var(--acc)}
 .pos{font-size:22px;min-width:44px}.rk.top{border-color:rgba(215,255,58,.45)}.bk{height:8px;border-radius:9px;background:var(--pn2);margin-top:8px;overflow:hidden}.bk i{display:block;height:100%;background:var(--acc);border-radius:9px;transition:width .8s cubic-bezier(.2,.9,.2,1)}.vw{color:var(--acc);font-family:var(--disp);font-weight:400;font-size:22px}.vi{width:110px;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px 10px;outline:0}.vi:focus{border-color:var(--acc)}
 @media(max-width:820px){.app{grid-template-columns:1fr}aside{position:fixed;top:auto;bottom:0;left:0;right:0;height:auto;flex-direction:row;z-index:40;background:rgba(5,5,5,.92);backdrop-filter:blur(14px);border:0;border-top:1px solid var(--line);padding:8px 8px calc(env(safe-area-inset-bottom,0px) + 8px);justify-content:space-around}.logo{display:none}.nav{padding:8px 3px;font-size:10.5px;flex-direction:column;gap:2px;text-align:center}.nav:hover{transform:none}main{padding:22px 16px 110px}.g2{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.ap{font-family:'Poppins','Space Grotesk',Arial,sans-serif;max-width:520px;margin:0 auto;padding:14px 18px 140px;min-height:100vh}
+.tb{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}.tb img{width:42px;height:42px;border-radius:50%}
+.avb{width:48px;height:48px;border-radius:50%;background:#16181b;border:1px solid var(--line);font-weight:700;color:#fff;cursor:pointer;font-family:inherit}
+.eb{font-size:13px;font-weight:700;letter-spacing:.09em;color:var(--mut);margin:16px 0 6px}
+.ap h1{font-family:'Poppins',var(--body);font-weight:700;font-size:38px;text-transform:none;margin:0 0 6px;line-height:1.08}
+.mut{color:var(--mut);margin:0 0 20px;line-height:1.5}.h2{font-size:22px;font-weight:700;margin:28px 0 12px;font-family:'Poppins',var(--body)}
+.g2s{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:16px}.sc{background:#0d0d0d;border:1px solid var(--line);border-radius:20px;padding:18px}.sc b{display:block;font-size:30px;color:var(--acc);font-weight:800}.sc span{color:var(--mut);font-size:13px}
+.pz{border-radius:26px;padding:26px 24px;margin:16px 0;min-height:170px;display:flex;flex-direction:column;justify-content:flex-end;background:linear-gradient(135deg,#3a1d5c,#12081f);border:1px solid rgba(255,255,255,.12);box-shadow:0 20px 60px rgba(120,60,200,.25)}
+.chip{align-self:flex-start;background:var(--acc);color:#050505;font-weight:700;padding:7px 14px;border-radius:99px;font-size:14px;margin-bottom:10px}.pz b{font-size:28px;line-height:1.1}.pz span{color:rgba(255,255,255,.7)}
+.me{display:flex;gap:18px;align-items:center;border:1px solid rgba(215,255,58,.4);background:#0d0d0d;border-radius:24px;padding:22px;margin:14px 0 26px}.big{font-size:54px;color:var(--acc);font-weight:800;line-height:1}.me b{display:block;font-size:20px}.me span{color:var(--mut)}
+.pod{display:flex;justify-content:center;align-items:flex-end;gap:10px;margin:8px 0 24px;text-align:center}.pc{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;word-break:break-word}
+.av{position:relative;width:76px;height:76px;border-radius:50%;background:#15171a;border:1px solid var(--line);display:grid;place-items:center;font-size:22px;font-weight:800}.p1 .av{width:104px;height:104px;font-size:30px;border-color:var(--acc);box-shadow:0 0 40px rgba(215,255,58,.2)}
+.av i{position:absolute;right:-2px;bottom:-2px;width:26px;height:26px;border-radius:50%;background:#e4e4e4;color:#111;font-size:14px;font-style:normal;display:grid;place-items:center}.p1 .av i{background:#f5c542}.p3 .av i{background:#e0975c}.pc b{font-size:17px}.pc span{color:var(--mut)}
+.r2{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:18px;background:#0d0d0d;border:1px solid var(--line)}.r2.me2{border-color:var(--acc)}.r2 b:first-child{min-width:36px;color:var(--mut)}.r2 span{flex:1;font-weight:600}.r2 em{font-style:normal;color:var(--acc);font-weight:700}
+.bn{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(env(safe-area-inset-bottom,0px) + 14px);width:min(500px,calc(100% - 28px));background:rgba(22,22,24,.92);backdrop-filter:blur(16px);border:1px solid var(--line);border-radius:34px;display:flex;justify-content:space-around;align-items:center;padding:10px 6px;z-index:30}
+.bn button{background:none;border:0;color:var(--mut);display:flex;flex-direction:column;align-items:center;gap:4px;font-size:12px;cursor:pointer;flex:1;font-family:inherit;transition:color .25s,transform .25s}.bn button:active{transform:scale(.92)}.bn button.on{color:#fff}
+.bn svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.bn .dp{background:var(--acc);color:#050505;width:64px;height:64px;flex:none;border-radius:50%;margin-top:-28px;justify-content:center;box-shadow:0 8px 26px rgba(215,255,58,.35)}.bn .dp svg{width:30px;height:30px;stroke-width:2.4}
 </style>
 </head>
 <body>
@@ -98,16 +115,8 @@ function field(f,val){var i,w=h('div',{class:'f'+(f.t==='ck'?' ck':'')}),l=h('la
  else i=h('input',{type:f.t||'text',value:val==null?'':val,placeholder:f.p||''});
  w.get=function(){return f.t==='ck'?i.checked:(f.t==='number'?(+i.value||0):i.value.trim());};
  w.append(l,i);if(f.t==='ck'){w.prepend(i);w.removeChild(l);w.append(l);}return w;}
-function board(vids,edit,cf,cn){
- var V=vids.filter(function(v){return v.status==='approved'&&(!cf||v.campaignId===cf);}),m={},md=['🥇','🥈','🥉'];
- V.forEach(function(v){var n=v.clipper;if(!n)return;m[n]=m[n]||{n:n,t:0,c:0};m[n].t+=+v.views||0;m[n].c++;});
- var R=Object.keys(m).map(function(k){return m[k];}).sort(function(a,b){return b.t-a.t;}),max=R.length?Math.max(R[0].t,1):1,lb=h('div',{class:'list'});
- R.forEach(function(r,i){lb.append(h('div',{class:'vr rk'+(i<3?' top':'')},h('b',{class:'pos'},md[i]||('#'+(i+1))),h('div',{style:'flex:1;min-width:140px'},h('b',0,r.n),h('div',{class:'bk'},h('i',{style:'width:'+Math.round(r.t/max*100)+'%'}))),h('span',{class:'tag'},r.c+' vidéo(s)'),h('b',{class:'vw'},fmt(r.t)+' vues')));});
- var T=V.slice().sort(function(a,b){return(+b.views||0)-(+a.views||0);}).slice(0,10),tl=h('div',{class:'list'});
- T.forEach(function(v,i){tl.append(h('div',{class:'vr'},h('b',{class:'pos'},md[i]||('#'+(i+1))),h('div',{style:'flex:1;min-width:140px'},h('b',0,v.title),h('div',{class:'row',style:'margin-top:4px'},v.clipper?h('span',{class:'tag'},'👤 '+v.clipper):null,cn?h('span',{class:'tag'},cn(v.campaignId)):null)),
-  edit?h('input',{type:'number',min:'0',class:'vi',value:v.views||0,onchange:function(e){db.doc('videos/'+v.id).update({views:Math.max(0,+e.target.value||0)}).then(function(){toast('Vues mises à jour ✓');},fail);}}):h('b',{class:'vw'},fmt(v.views)+' vues')));});
- return h('div',0,h('div',{class:'sec'},h('h3',0,'Clippeurs'),R.length?lb:h('div',{class:'empty'},'Le classement apparaîtra dès qu’une vidéo sera validée.')),h('div',{class:'sec'},h('h3',0,'Top vidéos'),T.length?tl:h('div',{class:'empty'},'Aucune vidéo validée pour l’instant.')));}
 var PF=[{k:'name',l:'Pseudo'},{k:'email',l:'Adresse Gmail',t:'email'},{k:'wa',l:'Numéro WhatsApp (avec indicatif)',t:'tel',p:'+226 70 00 00 00'},{k:'tiktok',l:'Username TikTok (sans @)',p:'tonpseudo'},{k:'youtube',l:'Username YouTube (sans @)',p:'tonpseudo'},{k:'method',l:'Moyen de paiement',t:'sel',o:[['mobile','Mobile Money'],['binance','Binance']]},{k:'op',l:'Opérateur Mobile Money',t:'sel',o:[['','Choisir…'],['Orange Money','Orange Money'],['MTN MoMo','MTN MoMo'],['Moov Money','Moov Money'],['Wave','Wave'],['Airtel Money','Airtel Money'],['M-Pesa','M-Pesa'],['Autre','Autre']]},{k:'momo',l:'Numéro Mobile Money',t:'tel'},{k:'holder',l:'Nom du titulaire du compte'},{k:'bin',l:'Binance Pay ID (chiffres)',p:'123456789'}];
+
 
 function chk(d){var wa=d.wa.replace(/[\s.-]/g,''),mo=d.momo.replace(/[\s.-]/g,'');
  if(!d.name||!d.email||!d.wa)return 'Pseudo, Gmail et WhatsApp sont obligatoires';
@@ -120,48 +129,62 @@ function chk(d){var wa=d.wa.replace(/[\s.-]/g,''),mo=d.momo.replace(/[\s.-]/g,''
  if(d.method==='mobile'&&(!d.op||!/^\+?\d{8,15}$/.test(mo)||!d.holder))return 'Complète ton Mobile Money (opérateur, numéro, titulaire)';
  if(d.method==='binance'&&!/^\d{5,20}$/.test(d.bin))return 'Binance Pay ID invalide (chiffres uniquement)';
  d.wa=wa;d.momo=mo;return '';}
-async function clipper(isAdm){var uid=us?await us.id():null;if(!uid)return msg('Accès réservé','Connecte-toi pour accéder à l’espace clippeurs.');
- if(isAdm)S.prev=true;var m0={};try{m0=(await us.me())||{};}catch(e){}
- var pref=db.doc('profiles/'+uid),ref=db.doc('submissions/'+uid),P=null,me={items:[]},C=[],VD=[],built=false,subs=false,ed=false,VL={pending:'En attente',approved:'Validée',rejected:'Refusée'};
- var sel=h('select'),ti=h('input',{placeholder:'Titre de ta vidéo'}),ur=h('input',{type:'url',placeholder:'https://…'}),st=h('div',{class:'grid'}),cg=h('div',{class:'grid'}),ls=h('div',{class:'list'}),bd=h('div'),pc=h('div',{class:'sec'});
+async function clipper(){var uid=await us.id(),m0={};try{m0=(await us.me())||{};}catch(e){}
+ var pref=db.doc('profiles/'+uid),ref=db.doc('submissions/'+uid),P=null,me={items:[]},C=[],VD=[],ST={},tab='home',ed=false,VL={pending:'En attente',approved:'Validée',rejected:'Refusée'},mois=new Date().toLocaleDateString('fr-FR',{month:'long'}).toUpperCase();
+ var sel=h('select'),ti=h('input',{placeholder:'Titre de ta vidéo'}),ur=h('input',{type:'url',placeholder:'https://…'});
  function F(l,i){return h('div',{class:'f'},h('label',0,l),i);}
  var go=h('button',{class:'btn p',onclick:async function(){var t=ti.value.trim(),u=ur.value.trim();
   if(!P||!sel.value||!t)return toast('Campagne et titre obligatoires');if(u.indexOf('https://')!==0)return toast('Le lien doit commencer par https://');
   go.disabled=true;try{var sn=await ref.get(),it=(sn.data()||{}).items||[];it.push({id:String(Date.now()),campaignId:sel.value,title:t,url:u,status:'pending',ts:Date.now()});await ref.set({name:P.name,items:it});ti.value='';ur.value='';toast('Envoyée ✓ En attente de validation');}catch(e){fail(e);}go.disabled=false;}},'Envoyer pour validation');
- var fs=h('div',{class:'sec'},h('h3',0,'Envoyer une vidéo'),F('Campagne',sel),F('Titre',ti),F('Lien de ta vidéo (https)',ur),go);
- function pick(id){sel.value=id;fs.scrollIntoView({behavior:'smooth'});ti.focus();}
- function hd(){return h('div',{class:'cpn'},h('div',{class:'logo'},h('img',{src:LOGO,alt:'',class:'lg'}),h('span',0,'Clip',h('b',0,'afrik'),h('small',0,'ESPACE CLIPPEURS'))),isAdm?h('button',{class:'btn s',onclick:function(){location.reload();}},'← Retour à l’admin'):null);}
- function lk(t,u){return h('a',{href:u,target:'_blank',rel:'noopener noreferrer',class:'tag'},t);}
- function drawP(){if(!P)return;pc.replaceChildren(h('h3',0,'Mon profil'),h('div',{class:'row',style:'margin-bottom:14px'},h('span',{class:'tag'},'👤 '+P.name),h('span',{class:'tag'},'✉ '+P.email),h('span',{class:'tag'},'📱 '+P.wa),P.tiktok?lk('TikTok @'+P.tiktok,'https://www.tiktok.com/@'+P.tiktok):null,P.youtube?lk('YouTube @'+P.youtube,'https://www.youtube.com/@'+P.youtube):null,h('span',{class:'tag live'},P.method==='binance'?'Binance · ••••'+String(P.bin||'').slice(-4):(P.op||'Mobile Money')+' · ••••'+String(P.momo||'').slice(-4))),h('button',{class:'btn s',onclick:function(){onboard(false);}},'Modifier mon profil'));}
- function drawC(){cg.replaceChildren();
-  C.forEach(function(c){var d=h('div',{style:'display:none'},h('p',{style:'white-space:pre-wrap'},c.brief||'Pas de brief pour l’instant.'),safeUrl(c.link)?h('a',{class:'btn s',href:c.link,target:'_blank',rel:'noopener noreferrer'},'Écouter le son ↗'):null);
-   cg.append(h('div',{class:'k cam'},h('div',{class:'cov',style:c.cover?'background-image:url('+BLOB(c.cover)+')':''},c.cover?'':'♪'),h('div',{class:'cb'},h('h3',0,c.title),h('p',0,c.artist||''),
-    h('div',{class:'row'},c.pay?h('span',{class:'tag live'},c.pay):null,c.cap?h('span',{class:'tag'},'Plafond '+fmt(c.cap)+' vues'):null,c.deadline?h('span',{class:'tag'},'Jusqu’au '+c.deadline):null),d,
-    h('div',{class:'row'},h('button',{class:'btn s',onclick:function(){d.style.display=d.style.display==='none'?'block':'none';}},'Voir le brief'),h('button',{class:'btn s p',onclick:function(){pick(c.id);}},'Envoyer une vidéo')))));});
-  if(!C.length)cg.append(h('div',{class:'empty',style:'grid-column:1/-1'},'Aucune campagne en ligne pour le moment. Reviens bientôt !'));}
- function drawS(){var n=P&&P.name,m={};VD.forEach(function(v){if(v.status==='approved'&&v.clipper)m[v.clipper]=(m[v.clipper]||0)+(+v.views||0);});
-  var R=Object.keys(m).sort(function(x,y){return m[y]-m[x];}),rk=n?R.indexOf(n):-1,mine=VD.filter(function(v){return v.status==='approved'&&n&&v.clipper===n;});
-  st.replaceChildren();[[C.length,'campagnes en ligne'],[mine.length,'vidéos validées'],[n&&m[n]?m[n]:0,'mes vues'],[rk<0?'—':'#'+(rk+1),'mon rang']].forEach(function(x){st.append(h('div',{class:'k'},h('b',0,typeof x[0]==='number'?fmt(x[0]):x[0]),h('span',0,x[1])));});}
- function drawL(){ls.replaceChildren();var it=(me.items||[]).slice().reverse();if(!it.length)ls.append(h('div',{class:'empty'},'Aucun envoi pour l’instant.'));it.forEach(function(x){ls.append(h('div',{class:'vr'},h('b',0,x.title),h('span',{class:'tag '+x.status},VL[x.status]||'')));});}
+ function ini(n){return(String(n||'?').replace(/[^A-Za-zÀ-ÿ0-9 ]/g,'').trim().split(/\s+/).map(function(w){return w[0]||'';}).join('').slice(0,2)||'?').toUpperCase();}
+ function fk(n){n=+n||0;if(n>=1e6)return(n/1e6).toFixed(1).replace('.',',')+' M';if(n>=1e3)return(n/1e3).toFixed(n>=1e5?0:1).replace('.',',')+' k';return String(n);}
+ function ic(d){var s=document.createElement('span');s.innerHTML='<svg viewBox="0 0 24 24">'+d+'</svg>';return s.firstChild;}
+ function rk(){var m={};VD.forEach(function(v){if(v.status==='approved'&&v.clipper)m[v.clipper]=(m[v.clipper]||0)+(+v.views||0);});return Object.keys(m).map(function(k){return{n:k,t:m[k]};}).sort(function(a,b){return b.t-a.t;});}
+ function mineV(){return VD.filter(function(v){return v.status==='approved'&&P&&v.clipper===P.name;});}
+ function go2(t){tab=t;render();window.scrollTo(0,0);}
+ function sc(v,l){return h('div',{class:'sc'},h('b',0,v),h('span',0,l));}
+ function prize(){if(!ST.prizeTitle)return null;return h('div',{class:'pz'},h('div',{class:'chip'},'À gagner ce mois-ci'),h('b',0,ST.prizeTitle),ST.prizeSub?h('span',0,ST.prizeSub):null);}
+ function cl(L){var g=h('div',{class:'list'});L.forEach(function(c){var d=h('div',{style:'display:none'},h('p',{style:'white-space:pre-wrap'},c.brief||'Pas de brief pour l’instant.'),safeUrl(c.link)?h('a',{class:'btn s',href:c.link,target:'_blank',rel:'noopener noreferrer'},'Écouter le son ↗'):null);
+  g.append(h('div',{class:'k cam'},h('div',{class:'cov',style:c.cover?'background-image:url('+BLOB(c.cover)+')':''},c.cover?'':'♪'),h('div',{class:'cb'},h('h3',0,c.title),h('p',0,c.artist||''),
+   h('div',{class:'row'},c.pay?h('span',{class:'tag live'},c.pay):null,c.cap?h('span',{class:'tag'},'Plafond '+fk(c.cap)+' vues'):null,c.deadline?h('span',{class:'tag'},'Jusqu’au '+c.deadline):null),d,
+   h('div',{class:'row'},h('button',{class:'btn s',onclick:function(){d.style.display=d.style.display==='none'?'block':'none';}},'Voir le brief'),h('button',{class:'btn s p',onclick:function(){sel.value=c.id;go2('dep');}},'Déposer')))));});
+  if(!L.length)g.append(h('div',{class:'empty'},'Aucune campagne en ligne pour le moment. Reviens bientôt !'));return g;}
+ function envois(){var l=h('div',{class:'list'}),it=(me.items||[]).slice().reverse();if(!it.length)l.append(h('div',{class:'empty'},'Aucun envoi pour l’instant.'));it.forEach(function(x){l.append(h('div',{class:'vr'},h('b',0,x.title),h('span',{class:'tag '+x.status},VL[x.status]||'')));});return l;}
+ function pHome(){var R=rk(),i=R.findIndex(function(r){return r.n===P.name;}),mv=mineV(),t=mv.reduce(function(a,v){return a+(+v.views||0);},0);
+  return h('div',0,h('p',{class:'eb'},'BIENVENUE'),h('h1',0,'Salut, '+P.name),h('p',{class:'mut'},'Choisis une campagne, dépose ta vidéo et grimpe au classement.'),
+   h('div',{class:'g2s'},sc(fk(t),'vues validées'),sc(i>=0?'#'+(i+1):'—','mon rang'),sc(String(mv.length),'vidéos validées'),sc(String(C.length),'campagnes en ligne')),prize(),h('h2',{class:'h2'},'Campagnes'),cl(C.slice(0,2)),C.length>2?h('button',{class:'btn',style:'margin-top:12px',onclick:function(){go2('camp');}},'Voir toutes les campagnes'):null);}
+ function pCamp(){return h('div',0,h('p',{class:'eb'},C.length+' EN LIGNE'),h('h1',0,'Campagnes'),h('p',{class:'mut'},'Choisis un son et lis le brief avant de poster.'),cl(C));}
+ function pDep(){return h('div',0,h('p',{class:'eb'},'NOUVELLE VIDÉO'),h('h1',0,'Déposer'),h('p',{class:'mut'},'Envoie le lien de ta vidéo publiée : l’équipe la valide.'),h('div',{class:'sec'},F('Campagne',sel),F('Titre',ti),F('Lien de ta vidéo (https)',ur),go),h('h2',{class:'h2'},'Mes envois'),envois());}
+ function pay(){if(!P)return '';var l=function(x){return '••••'+String(x||'').slice(-4);};return P.method==='binance'?'Binance · Pay ID '+l(P.bin):(P.op||'Mobile Money')+' · '+l(P.momo);}
+ function pGains(){var mv=mineV(),t=mv.reduce(function(a,v){return a+(+v.views||0);},0),by={},cn={};mv.forEach(function(v){by[v.campaignId]=(by[v.campaignId]||0)+(+v.views||0);});C.forEach(function(c){cn[c.id]=c;});
+  var l=h('div',{class:'list'});Object.keys(by).forEach(function(k){var c=cn[k];l.append(h('div',{class:'r2'},h('span',0,c?c.title:'Campagne'),c&&c.pay?h('span',{class:'tag live'},c.pay):null,h('em',0,fk(by[k])+' vues')));});
+  return h('div',0,h('p',{class:'eb'},'MES GAINS'),h('h1',0,fk(t)+' vues'),h('p',{class:'mut'},'Total de tes vidéos validées. L’équipe te paie selon le brief de chaque campagne.'),h('div',{class:'sec'},h('h3',0,'Moyen de paiement'),h('p',{class:'mut',style:'margin:0 0 12px'},pay()),h('button',{class:'btn s',onclick:function(){onboard(false);}},'Modifier')),h('h2',{class:'h2'},'Par campagne'),Object.keys(by).length?l:h('div',{class:'empty'},'Aucune vue validée pour l’instant.'));}
+ function pRank(){var R=rk(),i=R.findIndex(function(r){return r.n===P.name;}),m2=i>=0?R[i]:null,msg=m2?(i>0?'Plus que '+fk(R[i-1].t-m2.t+1)+' vues pour passer '+R[i-1].n+'.':'Tu es en tête, continue !'):'Fais valider une vidéo pour entrer au classement.';
+  var pod=h('div',{class:'pod'});[1,0,2].forEach(function(j){var r=R[j];if(!r)return;pod.append(h('div',{class:'pc p'+(j+1)},h('div',{class:'av'},ini(r.n),h('i',0,String(j+1))),h('b',0,r.n),h('span',0,fk(r.t))));});
+  var l=h('div',{class:'list'});R.slice(3).forEach(function(r,k){l.append(h('div',{class:'r2'+(r.n===P.name?' me2':'')},h('b',0,'#'+(k+4)),h('span',0,r.n),h('em',0,fk(r.t))));});
+  return h('div',0,h('p',{class:'eb'},mois+' · '+R.length+' CLIPPEUR'+(R.length>1?'S':'')+' CLASSÉ'+(R.length>1?'S':'')),h('h1',0,'Classement'),h('p',{class:'mut'},'Classé selon les vues de tes vidéos validées.'),prize(),
+   h('div',{class:'me'},h('b',{class:'big'},i>=0?'#'+(i+1):'—'),h('div',0,h('b',0,'Toi, '+fk(m2?m2.t:0)+' vues'),h('span',0,msg))),R.length?pod:h('div',{class:'empty'},'Le classement apparaîtra dès qu’une vidéo sera validée.'),l);}
+ var PG={home:pHome,camp:pCamp,dep:pDep,gains:pGains,rank:pRank},NV=[['home','Accueil','<path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z"/>'],['camp','Campagnes','<path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/>'],['dep','Déposer','<path d="M12 5v14M5 12h14"/>'],['gains','Gains','<rect x="3" y="6" width="18" height="13" rx="3"/><path d="M16 12.5h5"/>'],['rank','Classement','<path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M5 5h3M16 5h3M12 13v4M8 20h8"/>']];
+ function hd(){return h('div',{class:'tb'},h('img',{src:LOGO,alt:''}),h('button',{class:'avb',onclick:function(){onboard(false);}},ini(P?P.name:m0.name)));}
+ function render(){if(ed||!P||!P.done)return;if(document.activeElement===ti||document.activeElement===ur)return;
+  var nav=h('nav',{class:'bn'});NV.forEach(function(n){nav.append(h('button',{class:(tab===n[0]?'on':'')+(n[0]==='dep'?' dp':''),onclick:function(){go2(n[0]);}},ic(n[2]),n[0]==='dep'?null:n[1]));});
+  root.replaceChildren(h('div',{class:'ap'},hd(),PG[tab](),nav));}
  function onboard(first){ed=true;var ws={},fl=h('div');
   PF.forEach(function(f){var v=P&&P[f.k]!=null?P[f.k]:(f.k==='email'?(m0.email||''):(f.k==='name'?(m0.name||''):''));var w=field(f,v);ws[f.k]=w;fl.append(w);});
   var ms=ws.method.querySelector('select');function tg(){var b=ms.value==='binance';['op','momo','holder'].forEach(function(k){ws[k].style.display=b?'none':'';});ws.bin.style.display=b?'':'none';}ms.addEventListener('change',tg);tg();
   var ok=h('button',{class:'btn p',onclick:async function(){var d={};PF.forEach(function(f){d[f.k]=ws[f.k].get();});var er=chk(d);if(er)return toast(er);
-   ok.disabled=true;try{await pref.set(Object.assign({},d,{done:true,updatedAt:Date.now()}));P=Object.assign({},d,{done:true});toast('Profil enregistré ✓');mainUI();}catch(e){ok.disabled=false;fail(e);}}},'Enregistrer mon profil');
-  root.replaceChildren(h('div',{class:'cp'},hd(),h('h1',{class:'cph',style:'font-size:clamp(44px,10vw,96px)'},first?'Crée ton ':'Mon ',h('em',0,'profil')),h('p',{class:'sub'},'Renseigne tes infos une seule fois : on te contacte sur WhatsApp et on te paie par le moyen que tu choisis.'),
-   h('div',{class:'sec'},fl,h('p',{class:'sub',style:'margin:0 0 16px;font-size:14px'},'Ne partage jamais ton mot de passe ni tes clés Binance : seul ton Pay ID est nécessaire. L’équipe vérifie tes usernames avant tout paiement.'),h('div',{class:'row'},ok,first?null:h('button',{class:'btn',onclick:function(){mainUI();}},'Annuler')))));}
- function mainUI(){ed=false;built=true;
-  root.replaceChildren(h('div',{class:'cp'},hd(),h('h1',{class:'cph'},'Clippe. ',h('em',0,'Poste.'),h('br'),'Gagne.'),h('p',{class:'sub'},'Choisis une campagne, envoie ta vidéo et grimpe au classement.'),st,pc,h('h2',{class:'cps'},'Campagnes'),cg,h('h2',{class:'cps'},'Envoyer'),fs,h('h2',{class:'cps'},'Mes envois'),ls,h('h2',{class:'cps'},'Classement'),bd));
-  drawC();drawS();drawL();drawP();
-  if(subs)return;subs=true;
-  db.collection('campaigns').where('status','==','live').onSnapshot(function(sn){var v=sel.value;C=sn.docs.map(function(d){var x=d.data();x.id=d.id;return x;});sel.replaceChildren();C.forEach(function(c){sel.append(h('option',{value:c.id},c.title||''));});if(v)sel.value=v;drawC();drawS();},fail);
-  db.collection('videos').onSnapshot(function(sn){VD=sn.docs.map(function(d){var x=d.data();x.id=d.id;return x;});bd.replaceChildren(board(VD,false,'',null));drawS();},fail);
-  ref.onSnapshot(function(sn){me=sn.data()||me;drawL();},fail);}
- pref.onSnapshot(function(sn){P=sn.data()||null;if(!P||!P.done){if(!ed)onboard(true);}else if(!ed){if(!built)mainUI();else{drawS();drawP();}}},fail);}
+   ok.disabled=true;try{await pref.set(Object.assign({},d,{done:true,updatedAt:Date.now()}));P=Object.assign({},d,{done:true});ed=false;toast('Profil enregistré ✓');render();}catch(e){ok.disabled=false;fail(e);}}},'Enregistrer mon profil');
+  root.replaceChildren(h('div',{class:'ap'},h('div',{class:'tb'},h('img',{src:LOGO,alt:''}),first?null:h('button',{class:'btn s',onclick:function(){ed=false;render();}},'Annuler')),h('p',{class:'eb'},first?'BIENVENUE':'MON COMPTE'),h('h1',0,first?'Crée ton profil':'Mon profil'),h('p',{class:'mut'},'Renseigne tes infos une seule fois : on te contacte sur WhatsApp et on te paie par le moyen que tu choisis.'),
+   h('div',{class:'sec'},fl,h('p',{class:'mut',style:'font-size:14px'},'Ne partage jamais ton mot de passe ni tes clés Binance : seul ton Pay ID est nécessaire. L’équipe vérifie tes usernames avant tout paiement.'),ok)));}
+ db.collection('campaigns').where('status','==','live').onSnapshot(function(sn){var v=sel.value;C=sn.docs.map(function(d){var x=d.data();x.id=d.id;return x;});sel.replaceChildren();C.forEach(function(c){sel.append(h('option',{value:c.id},c.title||''));});if(v)sel.value=v;render();},fail);
+ db.collection('videos').onSnapshot(function(sn){VD=sn.docs.map(function(d){var x=d.data();x.id=d.id;return x;});render();},fail);
+ ref.onSnapshot(function(sn){me=sn.data()||me;render();},fail);
+ db.doc('site/settings').onSnapshot(function(sn){ST=sn.data()||{};render();},fail);
+ pref.onSnapshot(function(sn){P=sn.data()||null;if(!P||!P.done){if(!ed)onboard(true);}else if(!ed)render();},fail);}
 db=await claude.use('db');
 if(!db)return msg('Connexion requise','Connecte-toi pour accéder à ton espace clippeur.');
 us=await claude.use('user');
-await clipper(false);
+await clipper();
 })();
 </script>
 </body>
