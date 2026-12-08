@@ -1,5 +1,6 @@
 // Couche de synchronisation : fait tourner les pages sur Supabase (base partagée, temps réel, connexion Google)
 (function(){
+if(typeof supabase==='undefined'){var r0=document.getElementById('root');if(r0)r0.innerHTML='<div class="msg"><div><h1>Clip<span style="color:var(--acc)">afrik</span></h1><p class="sub">Connexion impossible. Vérifie ta connexion internet puis recharge la page.</p></div></div>';throw new Error('supabase-js non chargé');}
 var C=window.CLIPAFRIK_CONFIG||{},sb=supabase.createClient(C.SUPABASE_URL,C.SUPABASE_ANON_KEY),sess=null,root=document.getElementById('root');
 window.BLOB=function(id){return C.SUPABASE_URL+'/storage/v1/object/public/media/'+encodeURIComponent(id);};
 function split(p){var a=p.split('/');return{col:a[0],id:a.slice(1).join('/')};}
