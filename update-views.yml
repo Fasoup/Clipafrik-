@@ -1,0 +1,22 @@
+name: Actualiser les vues TikTok
+on:
+  schedule:
+    - cron: '0 */2 * * *'   # toutes les 2 heures
+  workflow_dispatch:          # bouton « Run workflow » pour lancer à la main
+concurrency:
+  group: vues
+  cancel-in-progress: false
+jobs:
+  vues:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node scripts/update-views.mjs
+        env:
+          SUPABASE_URL: https://ubjbpmmevdysqqlksvqn.supabase.co
+          SUPABASE_ANON_KEY: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InViamJwbW1ldmR5c3FxbGtzdnFuIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY0NzA4MjYsImV4cCI6MjExMjA0NjgyNn0.jrdqr8vQDRdnkCpvVu4kmmHgl7GW1y-6fSR61WP-xGE
+          VIEWS_TOKEN: ${{ secrets.VIEWS_TOKEN }}
